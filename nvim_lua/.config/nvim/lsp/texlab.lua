@@ -7,7 +7,7 @@ local function buf_clean(bufnr)
   local texlab_client = util.get_active_client_by_name(bufnr, "texlab")
   local params = {
     command = "texlab.cleanArtifacts",
-    arguments = { { uri = vim.uri_from_bufnr(bufnr) } },
+    arguments = { { uri = vim.uri.from_buf(bufnr) } },
   }
   if texlab_client then
     texlab_client.request("workspace/executeCommand", params, function(err, _)
@@ -25,7 +25,7 @@ local function buf_show_dep_graph(bufnr)
   local texlab_client = util.get_active_client_by_name(bufnr, "texlab")
   local params = {
     command = "texlab.showDependencyGraph",
-    -- arguments = { { uri = vim.uri_from_bufnr(bufnr) } },
+    -- arguments = { { uri = vim.uri.from_buf(bufnr) } },
   }
   if texlab_client then
     texlab_client.request("workspace/executeCommand", params, function(err, result)
