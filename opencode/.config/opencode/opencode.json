@@ -5,6 +5,7 @@
   "enabled_providers": [
     "goophy"
   ],
+  "model": "goophy/nhn-coder",
   "plugin": [
     "superpowers@git+https://github.com/obra/superpowers.git"
   ],
@@ -13,7 +14,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "NHN-PAI (Goophy)",
       "options": {
-        "baseURL": "http://localhost:22434/api/v1"
+        "baseURL": "http://localhost:22434/v1"
       },
       "models": {
         "nhn-coder": {
@@ -26,13 +27,16 @@
         "nhn-medium": {
           "name": "nhn-medium"
         },
+        "nhn-large": {
+          "name": "nhn-large"
+        },
         "nhn-large:fast": {
           "name": "nhn-large:fast",
-          "max_tokens": 16384,
           "limit": {
             "context": 8000,
             "output": 8000
-          }
+          },
+          "max_tokens": 16384
         },
         "nhn-embedding:bge-m3": {
           "name": "nhn-embedding"
@@ -46,14 +50,14 @@
   "permission": {
     "bash": {
       "*": "ask",
+      "cat": "allow",
+      "echo": "allow",
+      "id": "allow",
       "ls": "allow",
       "pwd": "allow",
-      "echo": "allow",
-      "cat": "allow",
+      "uname": "allow",
       "which": "allow",
-      "id": "allow",
-      "whoami": "allow",
-      "uname": "allow"
+      "whoami": "allow"
     },
     "edit": "ask",
     "webfetch": "allow"

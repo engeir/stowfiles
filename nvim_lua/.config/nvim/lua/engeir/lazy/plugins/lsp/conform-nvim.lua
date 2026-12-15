@@ -50,7 +50,6 @@ return {
         end,
         bib = { "tex-fmt", "llf", stop_after_first = true },
         css = { "dprint", "prettierd", stop_after_first = true },
-        d2 = { "d2" },
         dockerfile = { "dprint" },
         go = { "gofmt" },
         html = { "dprint" },
@@ -86,14 +85,6 @@ return {
       notify_on_error = true,
       -- Define custom formatters here
       formatters = {
-        d2 = {
-          command = "d2",
-          args = {
-            "fmt",
-            "$FILENAME",
-          },
-          stdin = false,
-        },
         dprint = {
           command = "dprint",
           args = {
