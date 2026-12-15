@@ -10,6 +10,7 @@ s.autoindent = true -- Good auto indent
 s.background = "dark" -- tell vim what the background colour looks like
 s.backup = false -- This is recommended by coc
 s.clipboard = "unnamedplus" -- Copy paste between vim and everything else
+vim.g.clipboard = "osc52"
 s.cmdheight = 1 -- More space for displaying messages
 s.colorcolumn = "88"
 s.completeopt = { "menuone", "noselect" } -- mostly just for cmp
